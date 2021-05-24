@@ -47,7 +47,7 @@ Trường hợp phiên bản sổ thấp hơn phiên bản hiện thời thì n�
 * Nhập tên gợi nhớ KH vào ô Ma_KH sẽ hiện ra bảng gợi ý các KH có tên như thông tin vừa nhập
 VD : Nhập "Trương Gia" sẽ ra bảng gợi nhớ gồm Đại Lý Thuế Trương Gia, Giải pháp tự động Trương Gia
 * Trường hợp chưa có Mã KH trong hệ thống => Nhấn Thêm để thêm trực tiếp KH ngay trên form
-Nếu tích vào dấu tự sinh thông tin KH thì hệ thống sẽ tự động lấy thông tin KH theo nguồn thongtindoanhnghiep.co (hiện chưa chuẩn xác lắm, không khuyến khích xài)
+Nếu tích vào dấu tự sinh thông tin KH thì hệ thống sẽ tự động lấy thông tin KH
  ### d. Tự động nhập thuế VAT khi có doanh số và thuế suất
 ## 5.
 
