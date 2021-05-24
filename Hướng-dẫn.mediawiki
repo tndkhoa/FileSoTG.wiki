@@ -1,5 +1,0 @@
-I.Kiểm tra phiên bản :
-Vào menu File Sổ Trương Gia -> Chọn About Me -> Nhìn xem phiên bản đang sử dụng là bao nhiêu.
-* Phiên bản sổ của bạn : Là phiên bản sổ đang sử dụng
-* Phiên bản hiện thời : Là phiên bản mới nhất của File sổ
-Trường hợp phiên bản sổ thấp hơn phiên bản hiện thời thì nên cập nhật để có file sổ mới nhất
