@@ -1,3 +1,8 @@
+Version 6.1.1
+ * Sửa : Thêm KH bằng API mới chính xác và nhanh hơn
+ * Sửa : Tự động chuyển ngày ht và ngày hd từ dạng 121087 -> 12/10/1987
+ * Thêm : Xem chi Version đã được cập nhật tới đâu
+
 Version 6.1.0
  * Sua : Loi MAC khong dang nhap duoc
 
