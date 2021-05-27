@@ -1,3 +1,7 @@
+Version 6.1.2 (27/05/2021)
+ * Thêm : tính năng cập nhật toàn bộ
+ * Sửa : lỗi import
+
 Version 6.1.1
  * Sửa : Thêm KH bằng API mới chính xác và nhanh hơn
  * Sửa : Tự động chuyển ngày ht và ngày hd từ dạng 121087 -> 12/10/1987
