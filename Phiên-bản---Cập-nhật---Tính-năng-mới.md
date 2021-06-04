@@ -1,3 +1,8 @@
+Version 6.1.4 (04-06-2021)
+ * Thêm : Tự động fit màn hình Sheet Menu cho mỗi máy tính
+ * Sửa : Lỗi cập nhật 2 dòng cuối của Hạch toán
+
+
 Version 6.1.3 (02-06-2021)
  * Thêm : Tính năng check trùng hóa đơn
  * Thêm phím tắt : Ctrl + Shift + C : Hiển thị Form Cập Nhật
