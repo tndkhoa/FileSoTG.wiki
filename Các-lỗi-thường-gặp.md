@@ -17,9 +17,11 @@ Dán 2 dòng lệnh sau vào :
 cd C:\WINDOWS\SYSWOW64    (Nhấn Enter)
 
 REGSVR32 MSCOMCTL.OCX   (Nhấn Enter)
+
 Nếu máy báo :
 "DLL ..... succeeded" 
 [Thành Công](https://imgur.com/Vn5WWlV)
+
 Nghĩa là đã thành công. Khởi động lại Excel
 
 
