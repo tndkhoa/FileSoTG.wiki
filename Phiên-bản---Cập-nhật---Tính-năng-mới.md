@@ -1,3 +1,12 @@
+Version 6.1.3 (02-06-2021)
+ * Thêm : Tính năng check trùng hóa đơn
+ * Thêm phím tắt : Ctrl + Shift + C : Hiển thị Form Cập Nhật
+ * Thêm phím tắt : Ctrl + Shift + X : Hiển thị Form Check trùng hóa đơn
+ * Sửa : Lỗi tổng hợp CĐPS
+ * Sửa : Chép vào bộ nhớ tạm bằng chữ tiếng Việt
+ * Thêm : Chức năng "Báo Cáo Kết Quả Hoạt Động Kinh Doanh"
+
+
 Version 6.1.2 (27/05/2021)
  * Thêm : tính năng cập nhật toàn bộ
  * Sửa : lỗi import
