@@ -1,3 +1,6 @@
+Version 6.1.5 (12-06-2021)
+ * Sửa : Lỗi cập nhật khi cập nhật riêng lẻ 1 tháng
+
 Version 6.1.4 (04-06-2021)
  * Thêm : Tự động fit màn hình Sheet Menu cho mỗi máy tính
  * Sửa : Lỗi cập nhật 2 dòng cuối của Hạch toán
