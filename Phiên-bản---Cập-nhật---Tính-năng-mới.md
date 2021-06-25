@@ -1,3 +1,6 @@
+Version 6.1.6 (25-06-2021)
+ * Sửa : Lỗi cập nhật hàng loại bị thiếu dữ liệu khi filter
+
 Version 6.1.5 (12-06-2021)
  * Sửa : Lỗi cập nhật khi cập nhật riêng lẻ 1 tháng
 
