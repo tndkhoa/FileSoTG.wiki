@@ -1,3 +1,6 @@
+Version 6.1.7 (17-03-2022)
+ * Thêm : thuế suất 7%, 8%
+
 Version 6.1.6 (25-06-2021)
  * Sửa : Lỗi cập nhật hàng loại bị thiếu dữ liệu khi filter
 
