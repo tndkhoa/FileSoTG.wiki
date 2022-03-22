@@ -1,3 +1,7 @@
+Version 6.1.8 (22-03-2022)
+ * Thêm : các loại thuế xuất khác (đưa vào xxx% )
+ * Sửa : lỗi kết chuyển khi có tháng không phát sinh
+
 Version 6.1.7 (17-03-2022)
  * Thêm : thuế suất 7%, 8%
 
