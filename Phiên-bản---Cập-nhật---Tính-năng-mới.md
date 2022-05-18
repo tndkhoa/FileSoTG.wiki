@@ -1,3 +1,7 @@
+Version 6.1.9 (18-05-2022)
+ * Sửa : lỗi kết chuyển theo tháng
+ * Sửa : Lỗi kết xuất bán ra
+
 Version 6.1.8 (22-03-2022)
  * Thêm : các loại thuế xuất khác (đưa vào xxx% )
  * Sửa : lỗi kết chuyển khi có tháng không phát sinh
