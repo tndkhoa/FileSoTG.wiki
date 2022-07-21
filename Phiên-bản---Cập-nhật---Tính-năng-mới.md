@@ -1,3 +1,7 @@
+Version 6.2.0 (22-07-2022)
+ * Tạm sửa lỗi đứng màn hình. Màn hình sẽ bị giật giật khi chạy các tính năng file sổ.
+
+
 Version 6.1.9 (18-05-2022)
  * Sửa : lỗi kết chuyển theo tháng
  * Sửa : Lỗi kết xuất bán ra
