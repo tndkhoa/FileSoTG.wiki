@@ -38,3 +38,10 @@ Các bạn sau khi cài Office 2019 Cần làn các thao tác sau để File ch�
 2. Chọn Default Printer là Microsoft Print to PDF (Không chọn máy in mạng, vì rất dể gây chậm). Lúc in thì mình mới chọn máy in.
 3. Nên đặt các file trên máy tính của mình rồi mới thao tác, hạn chế thao tác file ngay trên server.
 4. File > Account > (Account Privacy) Manage Settings > Bỏ chọn Enable Optional Connected expriences, bỏ chọn Optinal Diagnostic data, Let Office download online content...
+
+
+# V. Lỗi chặn marco trên Sharepoints hoặc máy chủ :
+Nhấn nút Windown, nhấn "Internet options" ->Chọn tab "Security" -> Chọn Trusted Sites -> Nhấn nút "Sites" -> ĐIền vào ô Add this website ... từng nội dung sau : (Nhớ bỏ tích Require server verification ... trước khi add)
+file://192.168.1.250/data
+https://dailythuetruonggia-my.sharepoint.com
+https://dailythuetruonggia.sharepoint.com
