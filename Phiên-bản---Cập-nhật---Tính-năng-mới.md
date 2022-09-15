@@ -1,3 +1,7 @@
+Version 6.2.1 (15-09-2022)
+ * Sửa lỗi file sổ không sử dụng được trên Sharepoints , Máy chủ.
+
+
 Version 6.2.0 (22-07-2022)
  * Tạm sửa lỗi đứng màn hình. Màn hình sẽ bị giật giật khi chạy các tính năng file sổ.
 
