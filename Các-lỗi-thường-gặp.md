@@ -42,6 +42,10 @@ Các bạn sau khi cài Office 2019 Cần làn các thao tác sau để File ch�
 
 # V. Lỗi chặn marco trên Sharepoints hoặc máy chủ :
 Nhấn nút Windown, nhấn "Internet options" ->Chọn tab "Security" -> Chọn Trusted Sites -> Nhấn nút "Sites" -> ĐIền vào ô Add this website ... từng nội dung sau : (Nhớ bỏ tích Require server verification ... trước khi add)
+
 file://192.168.1.250/data
+
 https://dailythuetruonggia-my.sharepoint.com
+
 https://dailythuetruonggia.sharepoint.com
+
